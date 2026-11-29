@@ -1,0 +1,51 @@
+# Local panel configuration and environment secrets
+/panel/config*
+!/panel/config.example.php
+.env
+.env.*
+*.pem
+*.key
+
+# SQLite data, database exports and backups
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*schema-dump*
+*.sql
+*.sql.gz
+!/panel/schema.sql
+*.dump
+*.bak
+
+# Login state, local settings and generated reports
+*.json
+!/panel/seo-guides.json
+*.json.gz
+*.jsonl
+*storage-state*
+*storage_state*
+.auth/
+playwright/.auth/
+*.csv
+*.graphml
+*.har
+
+# Python dependencies, caches and Windows builds
+venv/
+.venv/
+.run-venv/
+.build-venv/
+/desktop/dist/
+/desktop/build/
+__pycache__/
+*.py[cod]
+*.spec
+.pytest_cache/
+
+# Archive and OS files
+*.zip
+Thumbs.db
+.DS_Store

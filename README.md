@@ -1,5 +1,3 @@
-# KheradPayesh
-KheradPayesh is an open-source technical SEO crawler for Windows with a Persian and English interface. Crawl up to 10,000 URLs per scan, detect broken links and indexing issues, get remediation guidance in Persian, and share audit results through an optional self-hosted reporting panel.
 # KheradPayesh 3 | خردپایش ۳
 
 KheradPayesh is a technical SEO crawler for Windows with a bilingual Persian and English desktop interface, a local SQLite audit history, and an optional self-hosted reporting panel. Its focus is Persian-language remediation guidance and sharing selected audit results from a panel you control. For teams comparing it with tools such as Screaming Frog, the practical distinction is this Persian-first workflow, from crawl findings to a shared report with explanations in Persian.
